@@ -17,3 +17,4 @@ message="My name is "
 
 # TODO: print(greeting, message and name)
 print(greeting + message + Name )
+print(f"{greeting} {message} {Name}")
