@@ -7,9 +7,11 @@ Run it with:   python week1/hello.py
 """
 
 # TODO: print a greeting
-
+greeting=("Good morning.")
 
 # TODO: create a variable with your name, and use it in a message
-
+Name="LAWD"
 
 # TODO: try an f-string  ->  print(f"Hello, {name}!")
+message="My name is "
+print(greeting + message + Name )
